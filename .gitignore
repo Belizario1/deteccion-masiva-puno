@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Entorno virtual
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Datos y modelos
+data/
+models/weights/
+*.weights
+*.pth
+*.pt
+*.pb
+*.onnx
+
+# Salida
+output/
+results/
+videos/
+frames/
+logs/
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+
+# Imágenes (opcionales, comentar si se quieren incluir)
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de configuración local
+local_config.py
+secrets.py
+
+# Reportes generados
+*.csv
+*.json
+reports/
+
+# Caché
+.cache/
+*.cache
+
+# Archivos de sistema
+.env
+.env.local
+*.log
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
